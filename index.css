@@ -1,0 +1,125 @@
+/* index.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #3e8ef7, #6c5ce7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.wrapper {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.wrapper:hover {
+  transform: scale(1.01);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title img {
+  width: 36px;
+  margin-right: 12px;
+}
+
+.title h2 {
+  font-size: 26px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.content p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+#longUrl {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+#longUrl:focus {
+  border-color: #3e8ef7;
+  box-shadow: 0 0 0 3px rgba(62, 142, 247, 0.2);
+}
+
+.details {
+  margin-top: 25px;
+}
+
+#shortUrl {
+  font-size: 15px;
+  color: #222;
+  margin-bottom: 12px;
+  word-break: break-word;
+  background-color: #f8f9fa;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.details div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.copyBtn,
+.generateLnikBtn {
+  border: none;
+  cursor: pointer;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.copyBtn {
+  background-color: #f1f1f1;
+  color: #333;
+}
+
+.copyBtn:hover {
+  background-color: #e1e1e1;
+  transform: scale(1.03);
+}
+
+.copyBtn img {
+  width: 18px;
+}
+
+.generateLnikBtn {
+  background-color: #3e8ef7;
+  color: #fff;
+}
+
+.generateLnikBtn:hover {
+  background-color: #2e77d0;
+  transform: scale(1.03);
+}

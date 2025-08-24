@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raccourcisseur de Liens</title>
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+    <div class="wrapper">
+        <div class="title">
+            <img src="external-link.png" alt="">
+            <h2>Raccourcir un lien</h2>
+        </div>
+        <div class="content">
+            <p>Entrez votre lien</p>
+            <input type="text" id="longUrl" 
+            placeholder="www.example.com" >
+        </div>
+        <div class="details">
+            <p id="shortUrl">www.result.com </p>
+            <div>
+                <button class="copyBtn"
+                 onclick="copyShortUrl()" >
+                    <img src="copy.png" alt="">
+                </button>
+
+                <button class="generateLnikBtn"
+                onclick="generateShortLink()">
+                    Raccourcir
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
